@@ -11,7 +11,7 @@ rng = np.random.default_rng(2005)
 
 
 def mouse_click():
-    return norm(click(f=3200, tau=0.004, q=1.5, n=0.03, body=0.25, fb=480) +
+    return norm(click(f=3200, tau=0.004, q=1.5, n=0.04, body=0.25, fb=480) +
                 0.5 * click(f=1800, tau=0.008, q=1.0, n=0.04))
 
 
