@@ -15,6 +15,7 @@ on:
           - preview
           - render
           - still
+          - produce
       film_slug:
         description: 'Film folder slug (e.g. pet-rock, smoke-test, or new film slug)'
         required: true
@@ -129,6 +130,21 @@ jobs:
           cd ~/work/video-system/toon
           PYTHONPATH=. uv run python -m toon.stage.render "toon.films.${MODULE}.film" \
             --workers "${{ inputs.workers }}"
+
+      - name: Produce full film (final audio + render + contact sheet + instagram copy)
+        if: inputs.mode == 'produce'
+        run: |
+          MODULE="${{ inputs.film_slug }}"
+          MODULE="${MODULE//-/_}"
+          cd ~/work/video-system/audio
+          bash ./build.sh "../films/${{ inputs.film_slug }}"
+          cd ~/work/video-system/toon
+          PYTHONPATH=. uv run python -m toon.stage.render "toon.films.${MODULE}.film" \
+            --workers "${{ inputs.workers }}"
+          OUT="$HOME/work/video-system/films/${{ inputs.film_slug }}/out"
+          mkdir -p "$OUT/review"
+          ffmpeg -y -i "$OUT/${MODULE}.mp4" -vf "fps=18/46,scale=360:640,tile=6x3" -frames:v 1 "$OUT/review/contact.png"
+          ffmpeg -y -i "$OUT/${MODULE}.mp4" -c:v libx264 -crf 20 -preset slow -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$OUT/${MODULE}_instagram.mp4"
 
       - name: Upload outputs as artifact
         if: always() && inputs.mode != 'check'
