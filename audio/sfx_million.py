@@ -40,6 +40,10 @@ def tv_chime():
     return norm(y)
 
 
+def to_st(c, p=0.0):
+    return c if c.ndim == 2 else pan(c, p)
+
+
 def main(film_dir: str):
     film, tim, cue = load_film(film_dir)
     N = cue["n"]
@@ -51,41 +55,41 @@ def main(film_dir: str):
 
     # Subtle room tone
     room = bq(smooth_noise(N, 8.0, 2), "lp", 260) * 0.012
-    out[:N] += pan(room, 0.0)
+    out[:N] += to_st(room, 0.0)
 
     # Event hits
     if "card_snap" in E:
-        place(out, pan(click(f=2600, tau=0.008, n=0.06, body=0.3, fb=220), 0.0), E["card_snap"])
+        place(out, to_st(click(f=2600, tau=0.008, n=0.06, body=0.3, fb=220), 0.0), E["card_snap"])
     if "tag_stamp" in E:
-        place(out, pan(stamp_sfx(), 0.0), E["tag_stamp"])
+        place(out, to_st(stamp_sfx(), 0.0), E["tag_stamp"])
     if "coin_clink" in E:
-        place(out, pan(coin_hit(), -0.15), E["coin_clink"])
+        place(out, to_st(coin_hit(), -0.15), E["coin_clink"])
     if "grid_draw" in E:
         for k in range(4):
-            place(out, pan(click(f=2800 + k * 250, tau=0.006, n=0.04), -0.2 + 0.13 * k), E["grid_draw"] + k * 0.06)
+            place(out, to_st(click(f=2800 + k * 250, tau=0.006, n=0.04), -0.2 + 0.13 * k), E["grid_draw"] + k * 0.06)
     if "friends_laugh" in E:
-        place(out, pan(cash_register() * 0.55, 0.1), E["friends_laugh"])
+        place(out, to_st(cash_register() * 0.55, 0.1), E["friends_laugh"])
     if "click_1" in E:
-        place(out, pan(mouse_click(), 0.0), E["click_1"])
+        place(out, to_st(mouse_click(), 0.0), E["click_1"])
     if "click_2" in E:
         for k in range(3):
-            place(out, pan(mouse_click(), -0.2 + 0.2 * k), E["click_2"] + k * 0.07)
+            place(out, to_st(mouse_click(), -0.2 + 0.2 * k), E["click_2"] + k * 0.07)
     if "paper_slap" in E:
-        place(out, pan(stamp_sfx() * 0.85, 0.05), E["paper_slap"])
+        place(out, to_st(stamp_sfx() * 0.85, 0.05), E["paper_slap"])
     if "tv_chime" in E:
-        place(out, pan(tv_chime(), 0.0), E["tv_chime"])
+        place(out, to_st(tv_chime(), 0.0), E["tv_chime"])
     if "click_3" in E:
         for k in range(8):
-            place(out, pan(mouse_click() * 0.7, -0.35 + 0.1 * k), E["click_3"] + k * 0.055)
+            place(out, to_st(mouse_click() * 0.7, -0.35 + 0.1 * k), E["click_3"] + k * 0.055)
     if "gavel_stamp" in E:
-        place(out, pan(stamp_sfx(), -0.05), E["gavel_stamp"])
+        place(out, to_st(stamp_sfx(), -0.05), E["gavel_stamp"])
     if "register_total" in E:
-        place(out, pan(cash_register(), 0.0), E["register_total"])
+        place(out, to_st(cash_register(), 0.0), E["register_total"])
 
     # Whip whooshes on location/time cuts (S7, S8, S11, S12, S13)
     for sid in ("S7", "S8", "S11", "S12", "S13"):
         if sid in S:
-            place(out, pan(whoosh(0.22, 220, 1400) * 0.35, 0.0), max(0.0, S[sid] - 0.06))
+            place(out, to_st(whoosh(0.22, 220, 1400) * 0.35, 0.0), max(0.0, S[sid] - 0.06))
 
     x = out[:N]
     mx = np.abs(x).max()
