@@ -93,13 +93,13 @@ jobs:
         if: inputs.mode == 'scratch-audio'
         run: |
           cd ~/work/video-system/audio
-          ./build.sh "../films/${{ inputs.film_slug }}" --scratch
+          bash ./build.sh "../films/${{ inputs.film_slug }}" --scratch
 
       - name: Build final audio mix
         if: inputs.mode == 'full-audio'
         run: |
           cd ~/work/video-system/audio
-          ./build.sh "../films/${{ inputs.film_slug }}"
+          bash ./build.sh "../films/${{ inputs.film_slug }}"
 
       - name: Render still frame
         if: inputs.mode == 'still'
