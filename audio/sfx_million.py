@@ -41,11 +41,11 @@ def tv_chime():
 
 
 def main(film_dir: str):
-    d = load_film(film_dir)
-    N = t2s(d["duration"])
+    film, tim, cue = load_film(film_dir)
+    N = cue["n"]
     pad = N + t2s(1.5)
-    E = {e["id"]: float(e["time"]) for e in d["events"]}
-    S = {s["id"]: float(s["start"]) for s in d["shots"]}
+    E = {e["id"]: float(e["time"]) for e in tim["events"]}
+    S = {s["id"]: float(s["start"]) for s in tim["shots"]}
 
     out = np.zeros((pad, 2))
 

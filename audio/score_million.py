@@ -25,11 +25,11 @@ PROG = [
 
 
 def main(film_dir: str):
-    d = load_film(film_dir)
-    N = t2s(d["duration"])
+    film, tim, cue = load_film(film_dir)
+    N = cue["n"]
     pad = N + t2s(2.0)
-    S = {s["id"]: float(s["start"]) for s in d["shots"]}
-    END = float(d["duration"])
+    S = {s["id"]: float(s["start"]) for s in tim["shots"]}
+    END = float(cue["dur"])
 
     bass = np.zeros((pad, 2))
     drums = np.zeros((pad, 2))
