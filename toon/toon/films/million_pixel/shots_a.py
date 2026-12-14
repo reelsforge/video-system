@@ -49,7 +49,7 @@ cam1 = _log_push_cam("S1", DX, DY - 40.0, DZ, 2.2, 2.7, ap=2.0)
 
 def scene_s1(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0, paper=0.0)
+    pl = SA.desk(t, cam, typing=0.0, paper=0.0, chair=False)
     pl += GX.pixel_grid(0, DX, DY - 20.0, DZ, scale=0.62, t=(i - EV["card_snap"]) / FPS)
     pl += P.year_card("2005", WIDTH / 2, 340.0, t=max(0.0, (i - EV["card_snap"]) / FPS))
     return pl, SA.STAGE_BG["desk"]
@@ -62,7 +62,7 @@ cam2 = _log_push_cam("S2", DX, DY - 30.0, DZ, 2.5, 3.2, ap=2.2)
 
 def scene_s2(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0, paper=0.0)
+    pl = SA.desk(t, cam, typing=0.0, paper=0.0, chair=False)
     pl += GX.pixel_grid(0, DX, DY - 20.0, DZ, scale=0.62, t=1.0)
     if i >= EV["tag_stamp"]:
         pl += GX.badge("$1,000,000", "BLANK WEBPAGE", DX, DY - 20.0, DZ - 6.0,
@@ -73,10 +73,10 @@ def scene_s2(i, cam):
 # ---------------------------------------------------------------- S3: Alex (Gary bust) at night desk, tired + coin
 S3 = R["S3"]
 GZ3 = 40.0
-GX3, GY3 = 35.0, 120.0
+GX3, GY3 = 35.0, -140.0
 _eye3 = G.bust_point("eye_l", x=GX3, y=GY3, scale=0.95)[1]
-rig3 = CameraRig(Camera(x=GX3 + 20.0, y=_eye3 + 120.0, zoom=1.25, focus_z=GZ3, aperture=2.0), seed=303)
-rig3.push_in(S3[0], S3[1], by=1.22, y=_eye3 + 90.0)
+rig3 = CameraRig(Camera(x=GX3 + 20.0, y=_eye3 + 60.0, zoom=1.25, focus_z=GZ3, aperture=2.0), seed=303)
+rig3.push_in(S3[0], S3[1], by=1.22, y=_eye3 + 40.0)
 
 
 def clamp3(cam):
@@ -117,9 +117,9 @@ cam5 = _log_push_cam("S5", DX, DY - 20.0, DZ, 2.4, 3.1, ap=2.2)
 
 def scene_s5(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
-    pl += GX.pixel_grid(0, DX, DY - 20.0, DZ, scale=0.62, t=max(0.0, (i - EV["grid_draw"]) / FPS))
-    pl += GX.badge("1000 x 1000", "ONE MILLION PIXELS", DX, DY + 130.0, DZ - 6.0,
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
+    pl += GX.pixel_grid(0, DX, DY - 30.0, DZ, scale=0.60, t=max(0.0, (i - EV["grid_draw"]) / FPS))
+    pl += GX.badge("1000 x 1000", "ONE MILLION PIXELS", DX, DY + 105.0, DZ - 6.0,
                    scale=0.62, t=max(0.0, (i - EV["grid_draw"]) / FPS), bg="#ffffff")
     return pl, SA.STAGE_BG["desk"]
 
@@ -132,9 +132,9 @@ cam6 = Camera(x=_x6, y=_y6, zoom=2.8, focus_z=DZ, aperture=2.2)
 
 def scene_s6(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
-    pl += GX.pixel_grid(1, DX, DY - 20.0, DZ, scale=0.62, highlight_first=True, t=1.0)
-    pl += GX.badge("$1 / PIXEL", "10x10 BLOCKS", DX, DY + 125.0, DZ - 6.0,
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
+    pl += GX.pixel_grid(1, DX, DY - 30.0, DZ, scale=0.60, highlight_first=True, t=1.0)
+    pl += GX.badge("$1 / PIXEL", "10x10 BLOCKS", DX, DY + 105.0, DZ - 6.0,
                    scale=0.66, rot=2.0, t=(i - S6[0]) / FPS)
     return pl, SA.STAGE_BG["desk"]
 
@@ -164,7 +164,7 @@ cam8 = _log_push_cam("S8", DX, DY - 20.0, DZ, 2.6, 3.3, ap=2.2)
 
 def scene_s8(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     filled = 1 if i >= EV["click_1"] else 0
     pl += GX.pixel_grid(filled, DX, DY - 20.0, DZ, scale=0.62, highlight_first=True,
                         t=max(0.0, (i - EV["click_1"]) / FPS))
@@ -178,7 +178,7 @@ cam9 = _log_push_cam("S9", DX, DY - 20.0, DZ, 2.3, 2.9, ap=2.0)
 
 def scene_s9(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     pl += GX.pixel_grid(4, DX, DY - 20.0, DZ, scale=0.58, t=1.0)
     pl += GX.blog_cards(DX, DY - 10.0, DZ - 6.0, scale=0.82, t=(i - S9[0]) / FPS)
     return pl, SA.STAGE_BG["desk"]

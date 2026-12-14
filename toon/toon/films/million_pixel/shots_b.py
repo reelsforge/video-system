@@ -45,7 +45,7 @@ cam10 = _log_push_cam("S10", DX, DY - 20.0, DZ, 2.5, 3.1, ap=2.2)
 
 def scene_s10(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     filled = 14 if i >= EV["click_2"] else 4
     pl += GX.pixel_grid(filled, DX, DY - 20.0, DZ, scale=0.62, t=max(0.0, (i - EV["click_2"]) / FPS))
     return pl, SA.STAGE_BG["desk"]
@@ -58,7 +58,7 @@ cam11 = _log_push_cam("S11", DX, DY - 20.0, DZ, 2.3, 2.85, ap=2.0)
 
 def scene_s11(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     spin = min(1.0, max(0.0, (i - S11[0]) / 10.0))
     pl += P.newspaper("MILLION DOLLAR PAGE", DX, DY - 20.0, DZ - 4.0, scale=0.52, spin=spin)
     return pl, SA.STAGE_BG["desk"]
@@ -85,7 +85,7 @@ cam13 = _log_push_cam("S13", DX, DY - 20.0, DZ, 3.1, 2.4, ap=2.2)
 
 def scene_s13(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     u = min(1.0, max(0.0, (i - EV["click_3"]) / 18.0))
     filled = 60 + int(39 * u)
     pl += GX.pixel_grid(filled, DX, DY - 20.0, DZ, scale=0.62, t=1.0)
@@ -95,10 +95,10 @@ def scene_s13(i, cam):
 # ---------------------------------------------------------------- S14: In four months, Alex grins
 S14 = R["S14"]
 GZ14 = 40.0
-GX14, GY14 = 35.0, 120.0
+GX14, GY14 = 35.0, -140.0
 _eye14 = G.bust_point("eye_l", x=GX14, y=GY14, scale=0.95)[1]
-rig14 = CameraRig(Camera(x=GX14 + 20.0, y=_eye14 + 120.0, zoom=1.22, focus_z=GZ14, aperture=2.0), seed=314)
-rig14.push_in(S14[0], S14[1], by=1.25, y=_eye14 + 90.0)
+rig14 = CameraRig(Camera(x=GX14 + 20.0, y=_eye14 + 60.0, zoom=1.22, focus_z=GZ14, aperture=2.0), seed=314)
+rig14.push_in(S14[0], S14[1], by=1.25, y=_eye14 + 40.0)
 
 
 def clamp14(cam):
@@ -129,7 +129,7 @@ cam15 = _log_push_cam("S15", DX, DY - 20.0, DZ, 2.3, 2.9, ap=2.0)
 
 def scene_s15(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     pl += GX.pixel_grid(99, DX, DY - 20.0, DZ, scale=0.60, t=1.0)
     if i >= EV["gavel_stamp"]:
         pl += GX.badge("$38,100", "FINAL 1,000 ON EBAY", DX, DY - 20.0, DZ - 6.0,
@@ -144,7 +144,7 @@ cam16 = _log_push_cam("S16", DX, DY - 20.0, DZ, 2.8, 2.25, ap=2.0)
 
 def scene_s16(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     pl += GX.pixel_grid(100, DX, DY - 20.0, DZ, scale=0.60, t=1.0)
     pl += GX.badge("$1,037,100", "TOTAL GROSS", DX, DY - 20.0, DZ - 6.0,
                    scale=0.78, t=max(0.0, (i - EV["register_total"]) / FPS), bg="#ffe21a")
@@ -159,7 +159,7 @@ cam17 = _log_push_cam("S17", DX, DY - 20.0, DZ, 2.5, 2.9, ap=2.2)
 
 def scene_s17(i, cam):
     t = i / FPS
-    pl = SA.desk(t, cam, typing=0.0)
+    pl = SA.desk(t, cam, typing=0.0, chair=False)
     pl += GX.pixel_grid(100, DX, DY - 20.0, DZ, scale=0.62, t=1.0)
     return pl, SA.STAGE_BG["desk"]
 
