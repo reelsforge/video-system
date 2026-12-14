@@ -40,6 +40,8 @@ on:
 jobs:
   run:
     runs-on: ubuntu-24.04
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -145,6 +147,10 @@ jobs:
           mkdir -p "$OUT/review"
           ffmpeg -y -i "$OUT/${MODULE}.mp4" -vf "fps=18/46,scale=360:640,tile=6x3" -frames:v 1 "$OUT/review/contact.png"
           ffmpeg -y -i "$OUT/${MODULE}.mp4" -c:v libx264 -crf 20 -preset slow -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$OUT/${MODULE}_instagram.mp4"
+          gh release view "render-${{ inputs.film_slug }}" >/dev/null 2>&1 || gh release create "render-${{ inputs.film_slug }}" --title "${{ inputs.film_slug }} render" --notes "Rendered outputs"
+          gh release upload "render-${{ inputs.film_slug }}" "$OUT/${MODULE}_instagram.mp4" "$OUT/review/contact.png" --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Upload outputs as artifact
         if: always() && inputs.mode != 'check'
