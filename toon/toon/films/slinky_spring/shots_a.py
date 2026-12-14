@@ -29,7 +29,7 @@ def _aim_cam(sid: str, cx: float, cy: float, z: float, z0: float, z1: float, set
     def f(i):
         u = min(1.0, max(0.0, (i - a) / max(1, b - 1 - a)))
         zm = z0 * (z1 / z0) ** u
-        x, y = set_fn.aim(cx, cy, z, zm)
+        x, y = SA.aim(cx, cy, z, zm)
         return Camera(x=x, y=y, zoom=zm, focus_z=z, aperture=ap)
     return f
 
@@ -148,7 +148,7 @@ def scene_s7(i, cam):
 
 # S8: Static coil on counter (dead-still)
 S8 = R["S8"]
-_x8, _y8 = SB.aim(SX, SY - 20.0, SZ, 2.1)
+_x8, _y8 = SA.aim(SX, SY - 20.0, SZ, 2.1)
 cam8 = Camera(x=_x8, y=_y8, zoom=2.1, focus_z=SZ, aperture=2.2)
 
 

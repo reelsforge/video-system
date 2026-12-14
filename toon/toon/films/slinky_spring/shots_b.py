@@ -29,7 +29,7 @@ def _aim_cam(sid: str, cx: float, cy: float, z: float, z0: float, z1: float, set
     def f(i):
         u = min(1.0, max(0.0, (i - a) / max(1, b - 1 - a)))
         zm = z0 * (z1 / z0) ** u
-        x, y = set_fn.aim(cx, cy, z, zm)
+        x, y = SA.aim(cx, cy, z, zm)
         return Camera(x=x, y=y, zoom=zm, focus_z=z, aperture=ap)
     return f
 
