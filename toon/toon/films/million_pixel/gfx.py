@@ -93,7 +93,8 @@ def pixel_grid_sprite(filled_blocks: int, highlight_first: bool = False) -> Spri
 def pixel_grid(filled_blocks: int, x: float, y: float, z: float = 0.0, scale: float = 1.0,
                rot: float = 0.0, highlight_first: bool = False, t: float = 1.0) -> list[Placed]:
     s = scale * (0.9 + 0.1 * _pop(t, 0.18))
-    return put(pixel_grid_sprite(filled_blocks, highlight_first), x, y, z, s, rot, tag="gfx:pixel_grid")
+    return [Placed(pixel_grid_sprite(filled_blocks, highlight_first), x, y, z,
+                   rotation=rot, scale_x=s, scale_y=s, tag="gfx:pixel_grid")]
 
 
 @cached
@@ -120,8 +121,8 @@ def badge(label: str, sub: str, x: float, y: float, z: float = 0.0, scale: float
     if t < 0:
         return []
     s = scale * (0.45 + 0.55 * _pop(t, 0.2))
-    return put(badge_sprite(label, sub, bg, fg), x, y, z, s, rot,
-               opacity=clamp01(t / 0.06 + 0.35), tag="gfx:badge")
+    return [Placed(badge_sprite(label, sub, bg, fg), x, y, z, rotation=rot,
+                   scale_x=s, scale_y=s, opacity=clamp01(t / 0.06 + 0.35), tag="gfx:badge")]
 
 
 @cached
@@ -153,6 +154,7 @@ def blog_cards(x: float, y: float, z: float = 0.0, scale: float = 1.0, t: float 
         if dt < 0:
             continue
         s = scale * (0.5 + 0.5 * _pop(dt, 0.18))
-        out += put(blog_card_sprite(site, title, col), x + dx * scale, y + dy * scale,
-                   z - idx * 2.0, s, rot, opacity=clamp01(dt / 0.06 + 0.35), tag="gfx:blog")
+        out.append(Placed(blog_card_sprite(site, title, col), x + dx * scale, y + dy * scale,
+                          z - idx * 2.0, rotation=rot, scale_x=s, scale_y=s,
+                          opacity=clamp01(dt / 0.06 + 0.35), tag="gfx:blog"))
     return out
