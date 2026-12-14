@@ -1,0 +1,38 @@
+{
+  "voice": "am_michael",
+  "tailSeconds": 3.0,
+  "sentence_pause": 0.08,
+  "clause_pause": 0.03,
+  "segments": [
+    {"text": "November, nineteen forty-five. Four hundred steel springs sell out in ninety minutes.", "speed": 1.24, "gap": 0.12},
+    {"text": "Two years earlier, Richard James is a naval engineer in Philadelphia.", "speed": 1.24, "gap": 0.14},
+    {"text": "He knocks a tension spring off a shelf.", "speed": 1.24, "gap": 0.12},
+    {"text": "It does not fall flat. It steps. Down. Down. Down.", "speed": 1.24, "gap": 0.14},
+    {"text": "His wife names it Slinky. Price: one dollar.", "speed": 1.24, "gap": 0.2},
+    {"text": "A department store puts four hundred boxes on a shelf.", "speed": 1.24, "gap": 0.14},
+    {"text": "Nobody buys one. It just sits there.", "speed": 1.24, "gap": 0.25},
+    {"text": "So Richard sets up a ramp in the aisle.", "speed": 1.24, "gap": 0.12},
+    {"text": "Step. Flip. Step. Flip.", "speed": 1.24, "gap": 0.14},
+    {"text": "A crowd stops. Then another.", "speed": 1.24, "gap": 0.12},
+    {"text": "In ninety minutes, all four hundred are gone.", "speed": 1.24, "gap": 0.14},
+    {"text": "One dollar a coil.", "speed": 1.24, "gap": 0.16},
+    {"text": "Then newspapers print the story.", "speed": 1.24, "gap": 0.12},
+    {"text": "Then television shows the spring walking.", "speed": 1.24, "gap": 0.12},
+    {"text": "Boxes fly off the counter.", "speed": 1.24, "gap": 0.22},
+    {"text": "And he never sold a piece of steel.", "speed": 1.24, "gap": 0.18},
+    {"text": "He sold the moment it came alive.", "speed": 1.24, "gap": 0.2}
+  ],
+  "shot_beats": {},
+  "events": [
+    {"id": "card_snap", "kind": "year card snap", "shot": "S1", "line": 0, "w": "November,", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "spring_drop", "kind": "metallic spring boing", "shot": "S4", "line": 2, "w": "knocks", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "step_1", "kind": "spring step", "shot": "S5", "line": 3, "w": "Down.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "price_pop", "kind": "price tag pop", "shot": "S6", "line": 4, "w": "one", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "ramp_walk", "kind": "rhythmic spring walk", "shot": "S10", "line": 8, "w": "Step.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "register_1", "kind": "cash register ka-ching", "shot": "S12", "line": 10, "w": "four", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "paper_slap", "kind": "newspaper slap", "shot": "S14", "line": 12, "w": "print", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tv_chime", "kind": "broadcast chime", "shot": "S15", "line": 13, "w": "television", "edge": "start", "offset": 0.0, "nth": 0}
+  ],
+  "scratch_bed": "lounge",
+  "bed_silent_shots": ["S8", "S17"]
+}

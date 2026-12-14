@@ -1,0 +1,75 @@
+{
+  "slug": "slinky-spring",
+  "titles": [
+    "How a Dropped Ship Spring Sold 400 Toys in 90 Minutes",
+    "Why 400 People Bought a Steel Spring in 90 Minutes"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.0,
+  "tailSeconds": 3.0,
+  "end_card": "Nobody bought the steel.\nThey bought the walk.",
+  "facts_to_verify": [
+    "Richard James, a naval mechanical engineer, accidentally invented the Slinky in 1943 after knocking a tension spring off a shelf and watching it walk down to the floor (Time / Smithsonian).",
+    "On November 27, 1945, Gimbels department store in Philadelphia allowed James to demonstrate the toy during Christmas shopping (Time / Smithsonian).",
+    "Static displays drew little interest until James set up an inclined ramp to show it walking; all 400 units sold out in 90 minutes at $1 each (Time / Wikipedia)."
+  ],
+  "fact_check": {
+    "date": "2026-12-14",
+    "safe_numbers": ["1943", "November 1945", "400 coils", "90 minutes", "$1 each"],
+    "verdict": "PASS - verified against Time, Smithsonian Magazine, and Wikipedia."
+  },
+  "script": [
+    "November, nineteen forty-five. Four hundred steel springs sell out in ninety minutes.",
+    "Two years earlier, Richard James is a naval engineer in Philadelphia.",
+    "He knocks a tension spring off a shelf.",
+    "It does not fall flat. It steps. Down. Down. Down.",
+    "His wife names it Slinky. Price: one dollar.",
+    "A department store puts four hundred boxes on a shelf.",
+    "Nobody buys one. It just sits there.",
+    "So Richard sets up a ramp in the aisle.",
+    "Step. Flip. Step. Flip.",
+    "A crowd stops. Then another.",
+    "In ninety minutes, all four hundred are gone.",
+    "One dollar a coil.",
+    "Then newspapers print the story.",
+    "Then television shows the spring walking.",
+    "Boxes fly off the counter.",
+    "And he never sold a piece of steel.",
+    "He sold the moment it came alive."
+  ],
+  "cast": {
+    "gary": "Reused from pet-rock library as Richard James: tired, idea, grin, blink.",
+    "buyer": "Reused from pet-rock library as Gimbels department store buyer: sceptical, impressed.",
+    "child": "Reused from pet-rock library: child hugging box at Christmas.",
+    "slinky_gfx": "Code-drawn 2D steel coil graphic (props_gfx) shown coiled and walking."
+  },
+  "colour_script": [
+    {"scene": "hook - Gimbels 1945", "shots": "S1-S2", "light": "bright cream and red department store"},
+    {"scene": "desk 1943 - spring drops", "shots": "S3-S5", "light": "warm lamp in cobalt room"},
+    {"scene": "store - static vs ramp", "shots": "S6-S12", "light": "store daylight, ramp spotlight"},
+    {"scene": "press, TV & Christmas", "shots": "S13-S16", "light": "newsprint, studio, banknotes"},
+    {"scene": "turn & end card", "shots": "S17-S18", "light": "sunset desk + end card"}
+  ],
+  "shots": [
+    {"id": "S1", "line": 0, "words": "November, nineteen forty-five.", "framing": "insert", "on_screen": "Year card '1945' over department store counter.", "expression": "none", "action": "Year card snaps in.", "camera": "Push-in 1.0x -> 1.25x.", "set": "store"},
+    {"id": "S2", "line": 0, "words": "Four hundred steel springs sell out in ninety minutes.", "framing": "close-up insert", "on_screen": "Steel Slinky coil with '$1' price sign and '90 MIN' badge.", "expression": "none", "action": "Badge stamps onto frame.", "camera": "Push-in.", "set": "store"},
+    {"id": "S3", "line": 1, "words": "Two years earlier, Richard James is a naval engineer in Philadelphia.", "framing": "bust", "on_screen": "Richard (Gary rig) at night desk, tired.", "expression": "gary: tired, blink", "action": "Blink and slump.", "camera": "Slow push-in.", "set": "desk"},
+    {"id": "S4", "line": 2, "words": "He knocks a tension spring off a shelf.", "framing": "insert", "on_screen": "Steel coil perched on edge, tipping.", "expression": "none", "action": "Coil tips off edge.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S5", "line": 3, "words": "It does not fall flat. It steps. Down. Down. Down.", "framing": "insert", "on_screen": "Slinky stepping down three levels.", "expression": "none", "action": "Coil arcs step by step.", "camera": "Pull-out.", "set": "desk"},
+    {"id": "S6", "line": 4, "words": "His wife names it Slinky. Price: one dollar.", "framing": "close-up insert", "on_screen": "Slinky with '$1.00' price sign.", "expression": "none", "action": "Price sign swings in.", "camera": "Dead-still hold.", "set": "desk"},
+    {"id": "S7", "line": 5, "words": "A department store puts four hundred boxes on a shelf.", "framing": "wide", "on_screen": "Department store shelves and sceptical buyer.", "expression": "buyer: sceptical", "action": "Buyer looks at shelf.", "camera": "Whip in; push-in.", "set": "store"},
+    {"id": "S8", "line": 6, "words": "Nobody buys one. It just sits there.", "framing": "close-up insert", "on_screen": "Static coil on counter, zero movement.", "expression": "none", "action": "Dead-still hold.", "camera": "Dead-still hold.", "set": "store"},
+    {"id": "S9", "line": 7, "words": "So Richard sets up a ramp in the aisle.", "framing": "insert", "on_screen": "Inclined wooden ramp with coil at top.", "expression": "none", "action": "Ramp snaps into place.", "camera": "Push-in.", "set": "store"},
+    {"id": "S10", "line": 8, "words": "Step. Flip. Step. Flip.", "framing": "insert", "on_screen": "Slinky walking down the ramp.", "expression": "none", "action": "Coil walks step-flip.", "camera": "Push-in.", "set": "store"},
+    {"id": "S11", "line": 9, "words": "A crowd stops. Then another.", "framing": "bust", "on_screen": "Store buyer impressed.", "expression": "buyer: impressed", "action": "Buyer jaw drops.", "camera": "Push-in.", "set": "store"},
+    {"id": "S12", "line": 10, "words": "In ninety minutes, all four hundred are gone.", "framing": "insert", "on_screen": "Store register + 'SOLD OUT: 400' badge.", "expression": "none", "action": "Drawer pops open.", "camera": "Push-in.", "set": "store"},
+    {"id": "S13", "line": 11, "words": "One dollar a coil.", "framing": "insert", "on_screen": "Banknotes and '$1' price tag.", "expression": "none", "action": "Banknotes flutter.", "camera": "Pull-out.", "set": "store"},
+    {"id": "S14", "line": 12, "words": "Then newspapers print the story.", "framing": "insert", "on_screen": "Newspaper 'SLINKY SELLOUT'.", "expression": "none", "action": "Newspaper spins in.", "camera": "Whip in; push-in.", "set": "desk"},
+    {"id": "S15", "line": 13, "words": "Then television shows the spring walking.", "framing": "wide", "on_screen": "TV studio frame with walking spring.", "expression": "none", "action": "TV lights up.", "camera": "Whip in; push-in.", "set": "tv"},
+    {"id": "S16", "line": 14, "words": "Boxes fly off the counter.", "framing": "bust", "on_screen": "Richard grinning at desk + banknotes.", "expression": "gary: blink -> grin", "action": "Blink then grin.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S17", "line": 15, "words": "And he never sold a piece of steel.", "framing": "close-up insert", "on_screen": "Repeat of S6 coil in warm light.", "expression": "none", "action": "Quiet hold.", "camera": "Slow push-in.", "set": "desk"},
+    {"id": "S18", "line": 16, "words": "He sold the moment it came alive.", "framing": "wide", "on_screen": "Sunset desk + end card.", "expression": "none", "action": "End card fades in.", "camera": "Slow pull-out.", "set": "desk"}
+  ]
+}

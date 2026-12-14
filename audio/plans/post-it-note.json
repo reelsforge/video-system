@@ -1,0 +1,36 @@
+{
+  "voice": "am_michael",
+  "tailSeconds": 3.0,
+  "sentence_pause": 0.08,
+  "clause_pause": 0.03,
+  "segments": [
+    {"text": "Nineteen eighty. Offices everywhere are paying for glue that barely sticks.", "speed": 1.24, "gap": 0.14},
+    {"text": "Twelve years earlier, Spencer Silver makes a mistake at three M.", "speed": 1.24, "gap": 0.14},
+    {"text": "He tries to invent super-strong aerospace glue.", "speed": 1.24, "gap": 0.12},
+    {"text": "Instead, he gets weak glue. It peels right off.", "speed": 1.24, "gap": 0.22},
+    {"text": "Six years pass. Nobody wants it.", "speed": 1.24, "gap": 0.16},
+    {"text": "Then another engineer, Art Fry, is singing in church.", "speed": 1.24, "gap": 0.14},
+    {"text": "His paper bookmarks keep slipping out of his hymnal.", "speed": 1.24, "gap": 0.14},
+    {"text": "He remembers that weak glue.", "speed": 1.24, "gap": 0.14},
+    {"text": "He coats a scrap of canary-yellow paper.", "speed": 1.24, "gap": 0.12},
+    {"text": "Sticks it in. Peels it off. No tear.", "speed": 1.24, "gap": 0.16},
+    {"text": "Coworkers start leaving yellow notes on every desk.", "speed": 1.24, "gap": 0.14},
+    {"text": "They ship free samples to one whole city: Boise.", "speed": 1.24, "gap": 0.14},
+    {"text": "Ninety percent of offices reorder.", "speed": 1.24, "gap": 0.16},
+    {"text": "In nineteen eighty, Post-it Notes launch nationwide.", "speed": 1.24, "gap": 0.14},
+    {"text": "Newspapers write. Stores stock shelves.", "speed": 1.24, "gap": 0.22},
+    {"text": "And three M never fixed the weak glue.", "speed": 1.24, "gap": 0.18},
+    {"text": "They just found the job it was born to do.", "speed": 1.24, "gap": 0.2}
+  ],
+  "shot_beats": {},
+  "events": [
+    {"id": "card_snap", "kind": "year card snap", "shot": "S1", "line": 0, "w": "Nineteen", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "weak_stamp", "kind": "stamp slam", "shot": "S5", "line": 3, "w": "weak", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "note_stick", "kind": "crisp paper stick", "shot": "S10", "line": 9, "w": "Sticks", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "friends_laugh", "kind": "group cheer", "shot": "S11", "line": 10, "w": "yellow", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "order_stamp", "kind": "stamp slam", "shot": "S14", "line": 13, "w": "launch", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "paper_slap", "kind": "newspaper slap", "shot": "S15", "line": 14, "w": "Newspapers", "edge": "start", "offset": 0.0, "nth": 0}
+  ],
+  "scratch_bed": "lounge",
+  "bed_silent_shots": ["S5", "S17"]
+}

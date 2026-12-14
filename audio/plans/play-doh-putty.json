@@ -1,0 +1,37 @@
+{
+  "voice": "am_michael",
+  "tailSeconds": 3.0,
+  "sentence_pause": 0.08,
+  "clause_pause": 0.03,
+  "segments": [
+    {"text": "Nineteen fifty-six. Kids are begging for a tub of wallpaper cleaner.", "speed": 1.24, "gap": 0.14},
+    {"text": "One year earlier, Joe McVicker's family factory is going broke.", "speed": 1.24, "gap": 0.14},
+    {"text": "They make grey putty for cleaning coal soot off walls.", "speed": 1.24, "gap": 0.14},
+    {"text": "Homes switch to clean gas heat. Nobody needs it anymore.", "speed": 1.24, "gap": 0.22},
+    {"text": "Then Joe's sister-in-law brings a tub to her nursery class.", "speed": 1.24, "gap": 0.14},
+    {"text": "The kids do not clean anything. They roll it. Pinch it. Build.", "speed": 1.24, "gap": 0.14},
+    {"text": "Joe drops the cleaning label.", "speed": 1.24, "gap": 0.14},
+    {"text": "He dyes the putty three bright colors: red, yellow, and blue.", "speed": 1.24, "gap": 0.14},
+    {"text": "He puts it in a yellow tub. Calls it Play-Doh.", "speed": 1.24, "gap": 0.18},
+    {"text": "A Washington department store puts it on the counter.", "speed": 1.24, "gap": 0.14},
+    {"text": "Sceptical buyer. Curious kids.", "speed": 1.24, "gap": 0.14},
+    {"text": "Then the till starts ringing.", "speed": 1.24, "gap": 0.14},
+    {"text": "Then newspapers print the craze.", "speed": 1.24, "gap": 0.12},
+    {"text": "Then television shows kids sculpting live.", "speed": 1.24, "gap": 0.14},
+    {"text": "From dying factory to Christmas bestseller.", "speed": 1.24, "gap": 0.22},
+    {"text": "And Joe never invented a new formula.", "speed": 1.24, "gap": 0.18},
+    {"text": "He just handed the old one to a different crowd.", "speed": 1.24, "gap": 0.2}
+  ],
+  "shot_beats": {},
+  "events": [
+    {"id": "card_snap", "kind": "year card snap", "shot": "S1", "line": 0, "w": "Nineteen", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "zero_stamp", "kind": "stamp slam", "shot": "S5", "line": 3, "w": "Nobody", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "color_pop", "kind": "three bright pops", "shot": "S9", "line": 7, "w": "red,", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tub_pop", "kind": "tub pop", "shot": "S10", "line": 8, "w": "Play-Doh.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "register_1", "kind": "cash register ka-ching", "shot": "S13", "line": 11, "w": "ringing.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "paper_slap", "kind": "newspaper slap", "shot": "S14", "line": 12, "w": "print", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tv_chime", "kind": "broadcast chime", "shot": "S15", "line": 13, "w": "television", "edge": "start", "offset": 0.0, "nth": 0}
+  ],
+  "scratch_bed": "lounge",
+  "bed_silent_shots": ["S5", "S17"]
+}

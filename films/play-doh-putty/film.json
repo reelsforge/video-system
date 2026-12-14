@@ -1,0 +1,76 @@
+{
+  "slug": "play-doh-putty",
+  "titles": [
+    "How Dying Wallpaper Cleaner Became Play-Doh",
+    "How a Failing Putty Saved a Company in 1956"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.0,
+  "tailSeconds": 3.0,
+  "end_card": "Don't throw away the product.\nChange the room.",
+  "facts_to_verify": [
+    "Kutol Products in Cincinnati originally made a putty-like wallpaper cleaner to wipe coal-heater soot off walls (Smithsonian / HistoryFacts).",
+    "When homes switched to gas and oil heat, wallpaper cleaner sales collapsed and the company faced bankruptcy (Smithsonian).",
+    "Joe McVicker's sister-in-law, nursery teacher Kay Zufall, saw children loved molding the compound into shapes (Smithsonian).",
+    "In 1956, Joe McVicker formed Rainbow Crafts and launched Play-Doh in three colors (red, yellow, blue), stocked early by Woodward & Lothrop (HistoryFacts / WeirdScienceHistory)."
+  ],
+  "fact_check": {
+    "date": "2026-12-14",
+    "safe_numbers": ["1956", "3 colors", "red, yellow, blue"],
+    "verdict": "PASS - verified against Smithsonian Magazine and HistoryFacts."
+  },
+  "script": [
+    "Nineteen fifty-six. Kids are begging for a tub of wallpaper cleaner.",
+    "One year earlier, Joe McVicker's family factory is going broke.",
+    "They make grey putty for cleaning coal soot off walls.",
+    "Homes switch to clean gas heat. Nobody needs it anymore.",
+    "Then Joe's sister-in-law brings a tub to her nursery class.",
+    "The kids do not clean anything. They roll it. Pinch it. Build.",
+    "Joe drops the cleaning label.",
+    "He dyes the putty three bright colors: red, yellow, and blue.",
+    "He puts it in a yellow tub. Calls it Play-Doh.",
+    "A Washington department store puts it on the counter.",
+    "Sceptical buyer. Curious kids.",
+    "Then the till starts ringing.",
+    "Then newspapers print the craze.",
+    "Then television shows kids sculpting live.",
+    "From dying factory to Christmas bestseller.",
+    "And Joe never invented a new formula.",
+    "He just handed the old one to a different crowd."
+  ],
+  "cast": {
+    "gary": "Reused from pet-rock library as Joe McVicker: tired, idea, grin, blink.",
+    "buyer": "Reused from pet-rock library as Woodward & Lothrop buyer: sceptical, impressed.",
+    "child": "Reused from pet-rock library: child hugging box at Christmas.",
+    "playdoh_gfx": "Code-drawn 2D Play-Doh tub & colorful putty blobs (props_gfx)."
+  },
+  "colour_script": [
+    {"scene": "hook 1956", "shots": "S1-S2", "light": "bright store cream & red"},
+    {"scene": "failing factory desk", "shots": "S3-S6", "light": "cobalt night desk, grey putty"},
+    {"scene": "rebrand - 3 colors", "shots": "S7-S9", "light": "bright red, yellow, blue pop"},
+    {"scene": "department store & press", "shots": "S10-S15", "light": "store daylight, studio, Christmas"},
+    {"scene": "turn & end card", "shots": "S16-S18", "light": "sunset desk + end card"}
+  ],
+  "shots": [
+    {"id": "S1", "line": 0, "words": "Nineteen fifty-six.", "framing": "insert", "on_screen": "Year card '1956' over bright yellow tub.", "expression": "none", "action": "Year card snaps in.", "camera": "Push-in.", "set": "store"},
+    {"id": "S2", "line": 0, "words": "Kids are begging for a tub of wallpaper cleaner.", "framing": "close-up insert", "on_screen": "Yellow Play-Doh tub with 'WALLPAPER CLEANER' crossed out.", "expression": "none", "action": "Badge stamps on.", "camera": "Push-in.", "set": "store"},
+    {"id": "S3", "line": 1, "words": "One year earlier, Joe McVicker's family factory is going broke.", "framing": "bust", "on_screen": "Joe (Gary rig) tired at night desk.", "expression": "gary: tired, blink", "action": "Blink and slump.", "camera": "Slow push-in.", "set": "desk"},
+    {"id": "S4", "line": 2, "words": "They make grey putty for cleaning coal soot off walls.", "framing": "insert", "on_screen": "Dull grey putty lump on desk.", "expression": "none", "action": "Putty sits dull.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S5", "line": 3, "words": "Homes switch to clean gas heat. Nobody needs it anymore.", "framing": "insert", "on_screen": "'ZERO ORDERS' stamp on order form.", "expression": "none", "action": "Stamp slams down.", "camera": "Dead-still hold.", "set": "desk"},
+    {"id": "S6", "line": 4, "words": "Then Joe's sister-in-law brings a tub to her nursery class.", "framing": "wide", "on_screen": "Desk lamp warms up, tub appears.", "expression": "gary: tired -> idea", "action": "Brow raises.", "camera": "Pull-out.", "set": "desk"},
+    {"id": "S7", "line": 5, "words": "The kids do not clean anything. They roll it. Pinch it. Build.", "framing": "insert", "on_screen": "Three colorful sculpted shapes popping in.", "expression": "none", "action": "Shapes pop in one by one.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S8", "line": 6, "words": "Joe drops the cleaning label.", "framing": "insert", "on_screen": "Grey label 'CLEANER' stamped out.", "expression": "none", "action": "Stamp hits.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S9", "line": 7, "words": "He dyes the putty three bright colors: red, yellow, and blue.", "framing": "close-up insert", "on_screen": "Red, yellow, blue putty tubs side by side.", "expression": "none", "action": "Three tubs pop in.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S10", "line": 8, "words": "He puts it in a yellow tub. Calls it Play-Doh.", "framing": "insert", "on_screen": "Bright yellow 'PLAY-DOH' tub hero shot.", "expression": "none", "action": "Tub pops center.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S11", "line": 9, "words": "A Washington department store puts it on the counter.", "framing": "wide", "on_screen": "Department store counter + buyer.", "expression": "buyer: sceptical", "action": "Buyer looks.", "camera": "Whip in; push-in.", "set": "store"},
+    {"id": "S12", "line": 10, "words": "Sceptical buyer. Curious kids.", "framing": "bust", "on_screen": "Buyer expression flips sceptical -> impressed.", "expression": "buyer: impressed", "action": "Buyer smiles.", "camera": "Push-in.", "set": "store"},
+    {"id": "S13", "line": 11, "words": "Then the till starts ringing.", "framing": "insert", "on_screen": "Store register + banknotes.", "expression": "none", "action": "Banknotes fly.", "camera": "Push-in.", "set": "store"},
+    {"id": "S14", "line": 12, "words": "Then newspapers print the craze.", "framing": "insert", "on_screen": "Newspaper 'PLAY-DOH CRAZE'.", "expression": "none", "action": "Newspaper spins in.", "camera": "Whip in; push-in.", "set": "desk"},
+    {"id": "S15", "line": 13, "words": "Then television shows kids sculpting live.", "framing": "wide", "on_screen": "TV studio showing yellow Play-Doh tub.", "expression": "none", "action": "TV lights up.", "camera": "Whip in; push-in.", "set": "tv"},
+    {"id": "S16", "line": 14, "words": "From dying factory to Christmas bestseller.", "framing": "bust", "on_screen": "Joe grinning + banknotes.", "expression": "gary: blink -> grin", "action": "Blink then grin.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S17", "line": 15, "words": "And Joe never invented a new formula.", "framing": "close-up insert", "on_screen": "Quiet repeat of S10 yellow tub.", "expression": "none", "action": "Quiet hold.", "camera": "Slow push-in.", "set": "desk"},
+    {"id": "S18", "line": 16, "words": "He just handed the old one to a different crowd.", "framing": "wide", "on_screen": "Sunset desk + end card.", "expression": "none", "action": "End card fades in.", "camera": "Slow pull-out.", "set": "desk"}
+  ]
+}

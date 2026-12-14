@@ -1,0 +1,76 @@
+{
+  "slug": "post-it-note",
+  "titles": [
+    "How a Failed Glue Became a Billion-Dollar Sticky Note",
+    "Why a Useless 1968 Glue Became Post-it Notes"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.0,
+  "tailSeconds": 3.0,
+  "end_card": "A failed product is often\njust in the wrong room.",
+  "facts_to_verify": [
+    "In 1968, Dr. Spencer Silver at 3M tried to make a super-strong aerospace adhesive and accidentally made a weak, reusable low-tack glue (Wikipedia / 3M / MNHS).",
+    "For years 3M considered it a solution without a problem (Wikipedia / 3M).",
+    "In 1974, 3M engineer Art Fry got frustrated when paper bookmarks fell out of his church choir hymnal and used Silver's glue on yellow scrap paper (3M / USPTO).",
+    "After test-marketing and free samples in Boise, Idaho, 3M launched Post-it Notes nationwide in 1980 (MNHS / Wikipedia)."
+  ],
+  "fact_check": {
+    "date": "2026-12-14",
+    "safe_numbers": ["1968", "1974", "6 years", "1980"],
+    "verdict": "PASS - verified against 3M, USPTO, MNHS, and Wikipedia."
+  },
+  "script": [
+    "Nineteen eighty. Offices everywhere are paying for glue that barely sticks.",
+    "Twelve years earlier, Spencer Silver makes a mistake at three M.",
+    "He tries to invent super-strong aerospace glue.",
+    "Instead, he gets weak glue. It peels right off.",
+    "Six years pass. Nobody wants it.",
+    "Then another engineer, Art Fry, is singing in church.",
+    "His paper bookmarks keep slipping out of his hymnal.",
+    "He remembers that weak glue.",
+    "He coats a scrap of canary-yellow paper.",
+    "Sticks it in. Peels it off. No tear.",
+    "Coworkers start leaving yellow notes on every desk.",
+    "They ship free samples to one whole city: Boise.",
+    "Ninety percent of offices reorder.",
+    "In nineteen eighty, Post-it Notes launch nationwide.",
+    "Newspapers write. Stores stock shelves.",
+    "And three M never fixed the weak glue.",
+    "They just found the job it was born to do."
+  ],
+  "cast": {
+    "gary": "Reused from pet-rock library as Art Fry: tired, idea, grin, blink.",
+    "friends": "Reused from pet-rock library: coworkers cheering around yellow notes.",
+    "buyer": "Reused from pet-rock library as office store buyer: sceptical, impressed.",
+    "sticky_gfx": "Code-drawn 2D canary-yellow Post-it notes & glue bottle (props_gfx)."
+  },
+  "colour_script": [
+    {"scene": "hook 1980", "shots": "S1-S2", "light": "bright yellow note on cobalt desk"},
+    {"scene": "1968 failed glue", "shots": "S3-S5", "light": "cobalt night desk, 'FAILED' stamp"},
+    {"scene": "1974 choir bookmark", "shots": "S6-S10", "light": "warm lamp, canary yellow sticky note"},
+    {"scene": "Boise blitz & 1980 launch", "shots": "S11-S16", "light": "bar/office, store, newspaper, banknotes"},
+    {"scene": "turn & end card", "shots": "S17-S18", "light": "sunset desk + end card"}
+  ],
+  "shots": [
+    {"id": "S1", "line": 0, "words": "Nineteen eighty.", "framing": "insert", "on_screen": "Year card '1980' over canary yellow sticky note.", "expression": "none", "action": "Year card snaps in.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S2", "line": 0, "words": "Offices everywhere are paying for glue that barely sticks.", "framing": "close-up insert", "on_screen": "Canary yellow Post-it note peeling cleanly.", "expression": "none", "action": "Corner peels slightly.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S3", "line": 1, "words": "Twelve years earlier, Spencer Silver makes a mistake at three M.", "framing": "bust", "on_screen": "Engineer (Gary rig) tired at night desk.", "expression": "gary: tired, blink", "action": "Blink and slump.", "camera": "Slow push-in.", "set": "desk"},
+    {"id": "S4", "line": 2, "words": "He tries to invent super-strong aerospace glue.", "framing": "insert", "on_screen": "Glue bottle badge 'SUPER GLUE'.", "expression": "none", "action": "Bottle pops in.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S5", "line": 3, "words": "Instead, he gets weak glue. It peels right off.", "framing": "insert", "on_screen": "Note slips off + 'WEAK GLUE' stamp.", "expression": "none", "action": "Stamp slams.", "camera": "Dead-still hold.", "set": "desk"},
+    {"id": "S6", "line": 4, "words": "Six years pass. Nobody wants it.", "framing": "insert", "on_screen": "Year card '6 YEARS' over dusty bottle.", "expression": "none", "action": "Card snaps.", "camera": "Pull-out.", "set": "desk"},
+    {"id": "S7", "line": 5, "words": "Then another engineer, Art Fry, is singing in church.", "framing": "bust", "on_screen": "Art Fry (Gary rig) with idea.", "expression": "gary: tired -> idea", "action": "Brow raises.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S8", "line": 6, "words": "His paper bookmarks keep slipping out of his hymnal.", "framing": "insert", "on_screen": "Open booklet with paper slipping.", "expression": "none", "action": "Booklet opens.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S9", "line": 7, "words": "He remembers that weak glue.", "framing": "insert", "on_screen": "Yellow sticky note + 'AHA!' badge.", "expression": "none", "action": "Note snaps on.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S10", "line": 8, "words": "He coats a scrap of canary-yellow paper. Sticks it in. Peels it off.", "framing": "close-up insert", "on_screen": "Bright yellow sticky note with crisp tick.", "expression": "none", "action": "Tick draws on.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S11", "line": 10, "words": "Coworkers start leaving yellow notes on every desk.", "framing": "medium wide", "on_screen": "Friends at table cheering with yellow notes.", "expression": "friends: laughing", "action": "Notes pop around.", "camera": "Whip in; push-in.", "set": "bar"},
+    {"id": "S12", "line": 11, "words": "They ship free samples to one whole city: Boise.", "framing": "insert", "on_screen": "Cardboard box + 'FREE SAMPLES' badge.", "expression": "none", "action": "Box snaps in.", "camera": "Whip in; push-in.", "set": "store"},
+    {"id": "S13", "line": 12, "words": "Ninety percent of offices reorder.", "framing": "bust", "on_screen": "Store buyer impressed + '90% REORDER' badge.", "expression": "buyer: impressed", "action": "Buyer smiles.", "camera": "Push-in.", "set": "store"},
+    {"id": "S14", "line": 13, "words": "In nineteen eighty, Post-it Notes launch nationwide.", "framing": "insert", "on_screen": "Order form + 'ORDERED' stamp.", "expression": "none", "action": "Stamp slams.", "camera": "Push-in.", "set": "store"},
+    {"id": "S15", "line": 14, "words": "Newspapers write. Stores stock shelves.", "framing": "insert", "on_screen": "Newspaper 'POST-IT CRAZE'.", "expression": "none", "action": "Newspaper spins in.", "camera": "Whip in; push-in.", "set": "desk"},
+    {"id": "S16", "line": 15, "words": "And three M never fixed the weak glue.", "framing": "bust", "on_screen": "Art Fry grinning + banknotes.", "expression": "gary: blink -> grin", "action": "Blink then grin.", "camera": "Push-in.", "set": "desk"},
+    {"id": "S17", "line": 16, "words": "They just found the job it was born to do.", "framing": "close-up insert", "on_screen": "Repeat of S2 canary-yellow note.", "expression": "none", "action": "Quiet hold.", "camera": "Slow push-in.", "set": "desk"},
+    {"id": "S18", "line": 16, "words": "", "framing": "wide", "on_screen": "Sunset desk + end card.", "expression": "none", "action": "End card fades in.", "camera": "Slow pull-out.", "set": "desk"}
+  ]
+}
