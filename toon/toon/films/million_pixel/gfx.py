@@ -54,7 +54,7 @@ def pixel_grid_sprite(filled_blocks: int, highlight_first: bool = False) -> Spri
         cy = y0 + 22
         svg_path(cv, f"M{cx-5},{cy}a5,5 0 1,0 10,0a5,5 0 1,0 -10,0", fill=col, stroke=INK, w=1.6)
 
-    d_title, _ = text_d("MILLIONDOLLARHOMEPAGE", "futura", 14.0, 22.0, y0 + 22.0)
+    d_title, _ = text_d("MILLIONDOLLARHOMEPAGE", "futura_bold", 14.0, 22.0, y0 + 22.0)
     svg_path(cv, d_title, fill=INK)
 
     # Grid area (340 x 340)
@@ -109,8 +109,8 @@ def badge_sprite(label: str, sub: str = "", bg: str = YELLOW, fg: str = INK) -> 
     d1, _ = text_d(label, "rounded", sz, 0.0, -14.0 if sub else 0.0)
     svg_path(cv, d1, fill=fg)
     if sub:
-        sz2 = min(22.0, fit_size(sub, "futura", w - 36.0, 22.0))
-        d2, _ = text_d(sub, "futura", sz2, 0.0, 28.0)
+        sz2 = min(22.0, fit_size(sub, "futura_bold", w - 36.0, 22.0))
+        d2, _ = text_d(sub, "futura_bold", sz2, 0.0, 28.0)
         svg_path(cv, d2, fill=fg)
     return cv.sprite(f"mp_badge_{label}_{sub}_{bg}", (0.0, 0.0))
 
@@ -133,7 +133,7 @@ def blog_card_sprite(site: str, title: str, col: str) -> Sprite:
         svg_path(cv, rrect_d(x0, y0, x0 + w, y0 + h, 8), fill=INK, opacity=0.22)
     svg_path(cv, rrect_d(x0, y0, x0 + w, y0 + h, 8), fill=CREAM, stroke=INK, w=W_OUT)
     svg_path(cv, rrect_d(x0 + 12, y0 + 12, x0 + 68, y0 + 36, 4), fill=col, stroke=INK, w=1.6)
-    d_s, _ = text_d(site, "futura", 14.0, x0 + 40, y0 + 24)
+    d_s, _ = text_d(site, "futura_bold", 14.0, x0 + 40, y0 + 24)
     svg_path(cv, d_s, fill="#ffffff")
     sz = min(24.0, fit_size(title, "rockwell_bold", w - 32.0, 24.0))
     d_t, _ = text_d(title, "rockwell_bold", sz, 0.0, 14.0)
