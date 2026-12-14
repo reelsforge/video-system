@@ -183,9 +183,9 @@ def scene_s18(i, cam):
 
 SHOTS: list[ShotDef] = [
     ShotDef("S10", scene_s10, cam10, clamp=desk_clamp, name="S10 ten more squares"),
-    ShotDef("S11", scene_s11, cam11, enter=blur_whip(5), clamp=desk_clamp, name="S11 newspapers"),
-    ShotDef("S12", scene_s12, rig12, enter=blur_whip(5), clamp=tv_clamp, name="S12 television"),
-    ShotDef("S13", scene_s13, cam13, enter=blur_whip(5), clamp=desk_clamp, name="S13 grid fills"),
+    ShotDef("S11", scene_s11, cam11, enter=blur_whip("right", 5), clamp=desk_clamp, name="S11 newspapers"),
+    ShotDef("S12", scene_s12, rig12, enter=blur_whip("left", 5), clamp=tv_clamp, name="S12 television"),
+    ShotDef("S13", scene_s13, cam13, enter=blur_whip("right", 5), clamp=desk_clamp, name="S13 grid fills"),
     ShotDef("S14", scene_s14, rig14, clamp=clamp14, name="S14 four months grin"),
     ShotDef("S15", scene_s15, cam15, clamp=desk_clamp, name="S15 eBay $38,100"),
     ShotDef("S16", scene_s16, cam16, clamp=desk_clamp, name="S16 $1,037,100 total"),

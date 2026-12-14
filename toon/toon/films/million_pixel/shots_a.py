@@ -191,8 +191,8 @@ SHOTS: list[ShotDef] = [
     ShotDef("S4", scene_s4, rig4, clamp=desk_clamp, name="S4 wide desk"),
     ShotDef("S5", scene_s5, cam5, clamp=desk_clamp, name="S5 1000x1000 grid"),
     ShotDef("S6", scene_s6, lambda i: cam6, clamp=desk_clamp, name="S6 $1 per pixel hold"),
-    ShotDef("S7", scene_s7, rig7, enter=blur_whip(5), clamp=bar_clamp, name="S7 friends buy first"),
-    ShotDef("S8", scene_s8, cam8, enter=blur_whip(5), clamp=desk_clamp, name="S8 click 1 square"),
+    ShotDef("S7", scene_s7, rig7, enter=blur_whip("right", 5), clamp=bar_clamp, name="S7 friends buy first"),
+    ShotDef("S8", scene_s8, cam8, enter=blur_whip("left", 5), clamp=desk_clamp, name="S8 click 1 square"),
     ShotDef("S9", scene_s9, cam9, clamp=desk_clamp, name="S9 blogs link"),
 ]
 
